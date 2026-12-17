@@ -1,0 +1,4 @@
+# URLs para pedir indexación hoy (Search Console > Inspección de URLs > pegar > Solicitar indexación).
+# Orden de prioridad. Con estas pocas basta; no pidas indexar todas las páginas.
+https://www.fantasy5florida.com/
+https://www.fantasy5florida.com/day-2026-12-11.html

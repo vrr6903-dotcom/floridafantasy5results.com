@@ -1,0 +1,10 @@
+TRAZA DE LA CORRIDA - Florida Fantasy 5 - 2026-12-12T07:25:20.981687400
+Formato: [hora]  (ms que tardo el paso anterior)  paso actual
+Filtro: solo pasos que contienen "GeneradorTablasJSON"
+------------------------------------------------------------
+[07:26:16.967]  (    48 ms)    C4 | GeneradorTablasJSON.generarArchivos -> unos.json, pares.json, tercias.json
+[07:26:17.022]  (    57 ms)      C4.0 | GeneradorTablasJSON.csvUnos -> unos.csv
+[07:26:17.024]  (     2 ms)      C4.1 | GeneradorTablasJSON.csvPares -> pares.csv
+[07:26:17.045]  (    21 ms)      C4.2 | GeneradorTablasJSON.csvTercias -> tercias.csv
+[07:26:17.056]  (    11 ms)      C4.3 | GeneradorTablasJSON: terminaron pares.csv y tercias.csv
+[07:26:17.056]  (     0 ms)      C4.4 | GeneradorTablasJSON -> GeneradorPaginaCsv.generarArchivosTablas -> descargar-pares-csv.html y descargar-trios-csv.html
