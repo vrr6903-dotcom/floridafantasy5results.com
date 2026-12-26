@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Search your numbers in the draw history | Florida Fantasy 5</title>
 <meta name="description" content="Tool to search the full Florida Fantasy 5 history for how many times and in which draws your numbers, pairs or triplets hit.">
-<link rel="canonical" href="https://www.fantasy5florida.com/search.html">
+<link rel="canonical" href="https://floridafantasy5results.com/search.html">
 <link rel="stylesheet" href="estilos.css">
 <style>
 .tabs-estadisticas { display:flex; gap:4px; background:#fff; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.06); padding:6px; margin:10px 0 18px; flex-wrap:wrap; }
@@ -34,7 +34,7 @@
 <header class="header-bar">
   <div class="header-brand">⚡ Florida Fantasy 5 Results</div>
   <nav class="nav-menu" style="flex-wrap:wrap;gap:8px;justify-content:flex-end">
-    <a class="btn-glow" href="https://www.resultadosfantasy5florida.com" target="_blank" rel="noopener">🎰 Florida Fantasy 5 in Spanish</a>
+    <a class="btn-glow" href="https://resultadosfantasy5florida.com" target="_blank" rel="noopener">🎰 Florida Fantasy 5 en español</a>
   </nav>
 </header>
 <main class="main-container">
@@ -87,14 +87,14 @@
   <div class="cmp-grid" id="buscarGrid"></div>
   <div class="buscar-historial-controles">
     <input type="text" id="inputBuscarNumeros" placeholder="e.g. 01, 05, 07, 15, 20" style="min-width:260px;" hidden>
-    <button type="button" class="btn-buscar-historial" onclick="POS_BUSCAR=null;buscarEnHistorial()">🔵 Search the whole history</button>
+    <button type="button" class="btn-buscar-historial" onclick="POS_BUSCAR=null;buscarEnHistorial()">🔵 Search the full history</button>
     <button type="button" class="btn-limpiar-historial" onclick="limpiarBusquedaHistorial()">🗑️ Clear</button>
   </div>
-  <div style="margin-bottom:14px; font-size:0.85rem;">📥 Prefer it in Excel? <a href="historial.csv" download>Download the full history here</a>.</div>
+  <div style="margin-bottom:14px; font-size:0.85rem;">📥 Prefer to see it in Excel? <a href="historial.csv" download>Download the full history here</a>.</div>
   <div id="resumenBusquedaHistorial" style="margin-bottom:10px; font-weight:600;"></div>
   <div id="graficaAparicionesBuscar" style="margin-bottom:16px;"></div>
   <table class="tabla-historial">
-    <thead><tr><th>Draw</th><th>N1</th><th>N2</th><th>N3</th><th>N4</th><th>N5</th><th>Date</th></tr></thead>
+    <thead><tr><th>Draw</th><th>R1</th><th>R2</th><th>R3</th><th>R4</th><th>R5</th><th>Date</th></tr></thead>
     <tbody id="tablaBusquedaHistorialBody"></tbody>
   </table>
 </div>
@@ -103,8 +103,8 @@
   </aside>
 </main>
 <div style='text-align:center; font-size:1.1rem; font-weight:bold; color:#1e293b; padding:1rem; margin-top:2rem; border-top:1px solid #e2e8f0;'>
-  ⚖️ Statistics as a reference, you choose your numbers.<br>
-  <span style='font-size:0.9rem; font-weight:normal; color:#475569;'>Information has no official validity. Always check results on the official Florida Lottery website.</span>
+  ⚖️ Statistics as a guide, you decide your numbers.<br>
+  <span style='font-size:0.9rem; font-weight:normal; color:#475569;'>Information with no official validity. Always check the results on the official Florida Lottery website.</span>
 <span style="display:block; margin-top:8px; font-size:0.85rem; font-weight:normal;"><a href="about.html" style="color:#2563eb;">About</a> · <a href="privacy.html" style="color:#2563eb;">Privacy</a> · <a href="contact.html" style="color:#2563eb;">Contact</a></span>
 </div>
 <script>
@@ -135,7 +135,7 @@ async function buscarEnHistorial() {
     return;
   }
   if (numeros.length > 5) {
-    resumen.innerHTML = '⚠️ Maximum 5 numbers: each draw only has 5 (N1-N5).';
+    resumen.innerHTML = '⚠️ Maximum 5 numbers: each draw has only 5 (R1-R5).';
     return;
   }
   resumen.innerHTML = 'Searching...';
@@ -198,7 +198,7 @@ function dibujarAparicionesPorAnio(sorteos, idContenedor) {
   }
   contenedor.innerHTML =
     '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">' +
-      '<div style="font-size:1rem; font-weight:700; color:#1e293b;">📊 Appearances by year</div>' +
+      '<div style="font-size:1rem; font-weight:700; color:#1e293b;">📊 Appearances per year</div>' +
       '<button type="button" class="btn-limpiar-historial" onclick="cerrarGraficaAparicionesBuscar()">✖ Close</button>' +
     '</div>' +
     '<div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:12px; overflow-x:auto;">' +

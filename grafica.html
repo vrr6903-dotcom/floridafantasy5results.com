@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gap by Number</title>
+<title>Overdue by Number</title>
 <meta name="robots" content="noindex, follow">
 <link rel="stylesheet" href="estilos.css">
 <style>
@@ -30,7 +30,7 @@
       <div id="contenido"></div>
     </div>
     <div class="espacio-anuncio">
-      Ad space<br>(e.g. Adsterra 300x600)
+      Advertising space
     </div>
   </div>
 
@@ -40,7 +40,7 @@
   const contenido = document.getElementById('contenido');
 
   if (!raw) {
-    contenido.innerHTML = '<div class="sin-datos">⚠️ No data to chart.<br>Go back to the statistics page and click the 📈 icon on a number, pair or triplet.</div>';
+    contenido.innerHTML = '<div class="sin-datos">⚠️ There is no data to chart.<br>Go back to the statistics page and click the 📈 icon of a number, pair or triple.</div>';
     return;
   }
 
@@ -48,14 +48,14 @@
   try {
     datos = JSON.parse(raw);
   } catch (e) {
-    contenido.innerHTML = '<div class="sin-datos">⚠️ Could not read the chart data.</div>';
+    contenido.innerHTML = '<div class="sin-datos">⚠️ The chart data could not be read.</div>';
     return;
   }
 
   const { titulo, etiquetas, valores } = datos;
 
   if (!etiquetas || !valores || etiquetas.length === 0) {
-    contenido.innerHTML = '<div class="sin-datos">Not enough information to draw the chart.</div>';
+    contenido.innerHTML = '<div class="sin-datos">There is not enough information to draw the chart.</div>';
     return;
   }
 
@@ -126,9 +126,9 @@
     '<div class="grafica-titulo">📊 ' + titulo + '</div>' +
     '<svg viewBox="0 0 ' + anchoSvg + ' ' + altoSvg + '" style="width:100%; height:auto;">' + ejeSvg + barrasSvg + '</svg>' +
     '<div class="leyenda">' +
-      '<span><i style="background:#22c55e"></i> Low gap (≤10)</span>' +
-      '<span><i style="background:#f59e0b"></i> Medium gap (11-20)</span>' +
-      '<span><i style="background:#ef4444"></i> High gap (&gt;20)</span>' +
+      '<span><i style="background:#22c55e"></i> Low overdue (≤10)</span>' +
+      '<span><i style="background:#f59e0b"></i> Medium overdue (11-20)</span>' +
+      '<span><i style="background:#ef4444"></i> High overdue (&gt;20)</span>' +
     '</div>';
 })();
 </script>
