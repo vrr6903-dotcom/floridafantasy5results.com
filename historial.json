@@ -10682,5 +10682,7 @@
   {"concurso":12620,"fecha":"30/12/2026","sorteo":"Evening","numeros":[7,8,9,10,31]},
   {"concurso":12621,"fecha":"31/12/2026","sorteo":"Midday","numeros":[4,13,28,29,35]},
   {"concurso":12622,"fecha":"31/12/2026","sorteo":"Evening","numeros":[3,4,6,8,35]},
-  {"concurso":12623,"fecha":"01/01/2027","sorteo":"Midday","numeros":[3,14,15,16,29]}
+  {"concurso":12623,"fecha":"01/01/2027","sorteo":"Midday","numeros":[3,14,15,16,29]},
+  {"concurso":12624,"fecha":"01/01/2027","sorteo":"Evening","numeros":[1,2,9,11,21]},
+  {"concurso":12625,"fecha":"02/01/2027","sorteo":"Midday","numeros":[12,13,17,18,35]}
 ]
